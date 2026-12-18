@@ -28,15 +28,15 @@ const About = () => {
             <Fade duration={3000}>
               <p className="home-about-body">
                 My name is <b className="purple">R S Logabaalan </b>
-                and I am a <b className="purple">Artificial Intelligence & Data Science </b>
-                student at <b className="purple">Sri Eshwar College of Engineering </b>
-                in Coimbatore, TamilNadu.
+                and I am working as a <b className="purple">Robotics & AI - Engineer </b>
+                at <b className="purple">Bharat Forge Ltd </b>
+                in Pune, Maharastra.
                 <br />
                 <br />
                 I am proficient in various programming languages such as &nbsp;
                 <b className="purple">
                   {" "}
-                  C, C++, Java, Python, HTML, CSS and JavaScript.{" "}
+                  ROS2, C++, Java, Python, HTML, CSS and JavaScript.{" "}
                 </b>
                 <br />
                 <br />
@@ -44,19 +44,16 @@ const About = () => {
 
                 <b className="purple">
                   {" "}
-                  NodeJS, ReactJS, OpenCV, Pandas, Flask, Rest API's, Matplotlib, Seaborn and NumPy.{" "}
+                NodeJS, ReactJS, OpenCV, Pandas, Flask, Rest API's, Matplotlib, Seaborn and NumPy.{" "}
                 </b>
                 <br />
                 <br />
-                Whenever possible, I also apply my passion for developing
-                products with &nbsp;
+                I am Graduated my B.Tech in AI & DS at &nbsp;
                 <b className="purple">
-                  {" "}
-                  Modern Javascript Library and Frameworks.
+                  {""}
+                  Sri Eshwar College of Engineering, Coimbatore, TamilNadu
                 </b>
                 <br />
-                <br />In my free time, I enjoy learning new technologies and &nbsp;
-                <b className="purple">building new web technologies and models. </b>
               </p>
             </Fade>
           </Col>
