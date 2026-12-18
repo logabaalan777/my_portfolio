@@ -82,7 +82,7 @@ function EducationJourney() {
             Sri Eshwar College of Engineering, Coimbatore
           </h4>
           <p>
-            Studying Bachelor of Technology in Artificial Intelligence & Data Science field from Coimbatore, TamilNadu and gain CGPA 8.44.
+            Studying Bachelor of Technology in Artificial Intelligence & Data Science field from Coimbatore, TamilNadu and gain CGPA 8.67.
           </p>
         </VerticalTimelineElement>
 

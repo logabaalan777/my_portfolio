@@ -56,10 +56,54 @@ function ExperienceJourney() {
         </VerticalTimelineElement>
 
         <VerticalTimelineElement
+          className="vertical-timeline-element--work"
+          contentStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
+          date="July 2025 - July 2026"
+          iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          icon={<PersonIcon />}
+        >
+          <h5 className="vertical-timeline-element-title">
+            Bharat Forge Ltd (KSMS TSPL) - (Pune, Maharastra)
+          </h5>
+          <h6 className="vertical-timeline-element-subtitle mt-2" style={{ color: "#FFFB00" }}>
+            AI & ML Intern
+          </h6>
+          <p>• Contributed to developing a Robot Fleet Management System (FMS) for centralized robot control, task management, and monitoring.</p>
+          <p>• Developed dashboard integrations for real-time robot monitoring, remote control, and task execution.</p>
+          <p>• Implemented AR/VR-based quadruped robot control for immersive remote operation.</p>
+          <p>• Integrated LLM and VLM capabilities for intelligent robot interactions and task execution.</p>
+          <p>• Developed robot API integrations for command execution and automated workflows.</p>
+          <p>• Worked on computer vision-based dial gauge detection using image processing and geometric techniques.</p>
+        </VerticalTimelineElement>
+
+        <VerticalTimelineElement
+          className="vertical-timeline-element--work"
+          contentStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          contentArrowStyle={{ borderRight: "7px solid  rgb(78 22 112)" }}
+          date="July 2026 - present"
+          iconStyle={{ background: "rgb(78 22 112)", color: "#fbd9ad" }}
+          icon={<PersonIcon />}
+        >
+          <h5 className="vertical-timeline-element-title">
+            Bharat Forge Ltd (KSMS TSPL) - (Pune, Maharastra)
+          </h5>
+          <h6 className="vertical-timeline-element-subtitle mt-2" style={{ color: "#FFFB00" }}>
+            Robotics & AI Engineer
+          </h6>
+          <p>• Worked on autonomous forklifts (Stacker and BOPT) for industrial automation.</p>
+          <p>• Developed vision-based pallet detection, localization, and precision docking.</p>
+          <p>• Implemented human and obstacle detection for safe robot navigation.</p>
+          <p>• Worked on 2D/3D autonomous navigation using ROS2 and LiDAR.</p>
+          <p>• Integrated autonomous pallet pick-and-place and material handling workflows.</p>
+        </VerticalTimelineElement>
+
+        <VerticalTimelineElement
           iconStyle={{ background: "#fbd9ad", color: "rgb(78 22 112)" }}
           icon={<StarIcon />}
         />
       </VerticalTimeline>
+
     </div>
   );
 }
